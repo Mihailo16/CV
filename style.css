@@ -522,6 +522,21 @@ body::before {
   font-size: 14px;
 }
 
+/* Item Links */
+.item-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--accent-cyan);
+  text-decoration: none;
+}
+
+.item-link:hover {
+  text-decoration: underline;
+}
+
 /* Publications */
 .publications-section {
   margin-bottom: 32px;
@@ -773,7 +788,7 @@ body::before {
 /* ===== Štampa / PDF – svetla A4 verzija ===== */
 @page {
   size: A4;
-  margin: 10mm 0;
+  margin: 8mm 0;
 }
 
 @media print {
@@ -910,14 +925,14 @@ body::before {
   }
 
   .experience-item h4, .achievement-body h4 { font-size: 12.5px; }
-  .experience-item .date { margin: 3px 0 5px; }
-  .experience-item p, .achievement-body p { font-size: 10.5px; line-height: 1.45; }
+  .experience-item .date { margin: 2px 0 4px; }
+  .experience-item p, .achievement-body p { font-size: 10.2px; line-height: 1.4; }
 
   .skills-section,
   .certifications-section,
   .additional-skills-section { margin-top: 14px; }
 
-  .skill-item { margin: 6px 0; grid-template-columns: 90px 1fr 80px; }
+  .skill-item { margin: 4px 0; grid-template-columns: 90px 1fr 80px; }
   .skill-item span { font-size: 10.5px; }
   .skill-bar { height: 6px; background: #e2e8f0; border-color: #e2e8f0; }
 
@@ -925,8 +940,8 @@ body::before {
   .certification-item:hover {
     background: #faf5ff;
     border-color: #e9d5ff;
-    padding: 8px 12px;
-    margin: 6px 0;
+    padding: 6px 12px;
+    margin: 5px 0;
     transform: none;
   }
 
@@ -945,6 +960,7 @@ body::before {
   }
 
   .publications-section { margin-bottom: 18px; }
+  .item-link { font-size: 10.5px; margin-top: 4px; }
 
   .publication-item,
   .publication-item:hover {
